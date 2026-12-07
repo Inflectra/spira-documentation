@@ -1,6 +1,12 @@
 # Release Notes for Spira Addons
 This page shows summary information about releases in Spira's addons, data syncs, integrations, and optional features.
 
+## December 2026
+- [Spira MCP Server](https://github.com/Inflectra/mcp-server-spira) v2.1.1:
+
+    - Bug Fixes and Enhancements:
+        - [IN:14015] Fix linked test step description field not containing information about the linked test case
+
 ## November 2026
 - [Spira Extension for XWiki](../Wiki-Integration/XWiki.md) v1.0 (beta): new extension to embed live Spira data in the pages of an XWiki knowledge base
 
