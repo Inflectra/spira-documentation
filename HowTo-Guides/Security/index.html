@@ -7,9 +7,9 @@
 <link href="../Integrations-Troubleshoot/" rel="prev"/>
 <link href="../../SpiraPlan-Quick-Start-Guide/" rel="next"/>
 <link href="../../images/favicon.ico" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.0" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.1" name="generator"/>
 <title>Security - SpiraDocs</title>
-<link href="../../assets/stylesheets/main.618322db.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -4209,6 +4209,11 @@
 <td>Best practice NIST standards recommend a required password change at least once a year when combined with higher credential complexity standards and manual user input. Intervals that are too short are more cumbersome and harder to remember for the end user, resulting in more repetition and predictable patterns in credential formation. If your organization uses a password manager, it is more appropriate to use 90 days as credentials can be randomized and are not subject to manual complexity decreases. Note that this setting does not apply to organizations that utilize an identity provider or SSO solution.</td>
 </tr>
 <tr>
+<td>API Key Rotation Interval</td>
+<td>90</td>
+<td>Best practice recommends that long-lived credentials such as API Keys are rotated on a regular schedule to limit the window of exposure if a key is ever leaked. The default of 90 days is a reasonable balance for most organizations; more sensitive environments may use a shorter interval. Setting this to 0 (or leaving it blank) disables the policy so API Keys never expire, which is not recommended. Users are warned on their profile and at login during the final 7 days before a key expires, and expired keys are rejected by both the REST and SOAP APIs.</td>
+</tr>
+<tr>
 <td>Require Password Change on First Login</td>
 <td>Yes</td>
 <td>Best practice recommends that new credentials following appropriate complexity standards should be created upon first login.</td>
@@ -4359,7 +4364,7 @@
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
-<script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+<script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>

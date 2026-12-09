@@ -7,9 +7,9 @@
 <link href="../System-Users/" rel="prev"/>
 <link href="../System-Integration/" rel="next"/>
 <link href="../../images/favicon.ico" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.0" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.1" name="generator"/>
 <title>System - SpiraDocs</title>
-<link href="../../assets/stylesheets/main.618322db.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -4535,6 +4535,7 @@
 <li><strong>Max Login Attempts Window</strong>: Set this to the number of minutes over which invalid login attempts are evaluated before locking the user's account.</li>
 <li><strong>Account Lockout Period</strong>: Set this to the duration (in minutes) to keep an account locked after too many invalid login attempts.</li>
 <li><strong>Password Change Interval</strong>: If set to a value, it will require all password to be changed after the specified number of days.</li>
+<li><strong>API Key Rotation Interval</strong>: Set this to the number of days that a user's API Key stays valid before it must be regenerated, with a default value of 90 days. Leaving the field blank or setting it to 0 disables the policy, meaning that API Keys never expire.</li>
 <li><strong>Require Password Change on First Login</strong>: Enabling this requires all new users to change their password on first login.</li>
 <li><strong>Disallow Names in Passwords</strong>: If enabled, passwords cannot contain the user's real name and/or username.</li>
 <li><strong>Enable <a href="#enable-2-step-authentication">2-Step</a> Authentication</strong>: If enabled (the default), users can add a one-time password to their profile in addition to their primary password for added security. This feature is available to users who authenticate using the application's username and password system, or with LDAP. Users who authenticate with an external provider can not use Spira's 2-step authentication. Users can manage their one-time passwords on their <a href="../../Spira-User-Manual/User-Product-Management/#2-step-authentication">User Profile</a>. Administrators can remove a one-time password for a user from <a href="../System-Users/#edit-an-existing-user">Edit User</a> page. </li>
@@ -4718,6 +4719,7 @@
 <li>System admin Security Settings</li>
 <li>LDAP Configuration</li>
 <li>Email Configuration</li>
+<li>Data synchronization plug-in configuration</li>
 </ul>
 </div>
 <p>The system history list page shows system administrators all the currently recorded changes made at the system level. By default, items are shown in chronological order with the most recent at the top. The list can be filtered. Each history entry shows:</p>
@@ -4796,7 +4798,7 @@
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
-<script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+<script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>

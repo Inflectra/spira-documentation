@@ -7,9 +7,9 @@
 <link href="../release-notes-inflectra.ai-v1/" rel="prev"/>
 <link href="../release-notes-v8/" rel="next"/>
 <link href="../../images/favicon.ico" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.0" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.1" name="generator"/>
 <title>Version 9 - SpiraDocs</title>
-<link href="../../assets/stylesheets/main.618322db.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -3927,6 +3927,15 @@
     </label>
 <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
 <li class="md-nav__item">
+<a class="md-nav__link" href="#version-97-december-2026">
+<span class="md-ellipsis">
+      
+        Version 9.7 (December 2026)
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
 <a class="md-nav__link" href="#version-96-october-2026">
 <span class="md-ellipsis">
       
@@ -4195,6 +4204,15 @@
     </label>
 <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
 <li class="md-nav__item">
+<a class="md-nav__link" href="#version-97-december-2026">
+<span class="md-ellipsis">
+      
+        Version 9.7 (December 2026)
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
 <a class="md-nav__link" href="#version-96-october-2026">
 <span class="md-ellipsis">
       
@@ -4292,6 +4310,49 @@
 <div class="md-content" data-md-component="content">
 <article class="md-content__inner md-typeset">
 <h1 id="release-notes-for-spira-v9">Release Notes for Spira v9<a class="headerlink" href="#release-notes-for-spira-v9" title="Permanent link">¶</a></h1>
+<h2 id="version-97-december-2026">Version 9.7 (December 2026)<a class="headerlink" href="#version-97-december-2026" title="Permanent link">¶</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Summary</p>
+<p>Spira 9.7 focuses on security and stability, with security fixes, a new API key rotation setting, and improved performance when working with requirements. It also records data sync changes in history and adds an option to confirm deletions by typing your username.</p>
+</div>
+<details class="success">
+<summary>New Features</summary>
+<ul>
+<li>Adds a new <a href="../../Spira-Administration-Guide/System/#security-settings">API Key Rotation Interval</a> security setting that lets administrators set an expiry lifespan on user API Keys [IN:13416]</li>
+<li>Adds a new <a href="../../Spira-Administration-Guide/System-Workspaces/#edit-a-product">Require Username Confirmation on Delete</a> product setting that makes users type their username before deleting an artifact [IN:13505]</li>
+<li>Records data synchronization changes in <a href="../../Spira-Administration-Guide/Product-General-Settings/#auditing-product-mapping-changes">product history</a> and <a href="../../Spira-Administration-Guide/System/#system-history-changes">system history</a>, to help administrators audit and troubleshoot data syncs [IN:13071] [IN:13596]</li>
+<li>New REST API endpoints to list, view, create, update, and delete <a href="../../Spira-Administration-Guide/System-Reporting/#edit-graphs">custom graphs</a>, and to preview a graph query's results [RQ:6037] [RQ:6038] [RQ:6039] [RQ:6040] [RQ:6041] [RQ:6042]</li>
+<li>New REST API endpoints to retrieve a single product member's details and role, including for the current user [IN:13703]</li>
+</ul>
+</details>
+<details class="bug">
+<summary>Bug fixes and enhancements</summary>
+<ul>
+<li>Add a default timeout to REST API requests [IN:13437]</li>
+<li>Add missing role settings, such as Template Admin and Limited View, to the product role API [IN:13579]</li>
+<li>Correct an error when showing or hiding system custom property columns on list pages [IN:12773]</li>
+<li>Documentation and Knowledge Base article updates and enhancements [IN:10464] [IN:11919]</li>
+<li>Enforce the template's Status Bulk Edit setting consistently across the application [IN:12870]</li>
+<li>Fix an error in the Source Code Commits widget on the product home page [IN:13409]</li>
+<li>Fix SOAP API errors when Spira is hosted behind a load balancer or proxy that handles HTTPS [IN:13632]</li>
+<li>Fix the event log cleanup not trimming the log on busy systems [IN:13807]</li>
+<li>Fix the login page clearing the username and password without logging the user in [IN:11085]</li>
+<li>Fix workflow page buttons losing their text and icons when a warning is shown [IN:12351]</li>
+<li>Improve <a href="../../Spira-User-Manual/Application-Wide/#comments">adding comments</a> on details pages, with the comment box shown above existing comments when sorted newest first and a new <a href="../../Spira-User-Manual/Appendix-1-Keyboard-Shortcuts/">keyboard shortcut</a> to jump to it [IN:5221]</li>
+<li>Keep report section editing dialogs open when clicking outside them, so unsaved changes are not lost [IN:6713]</li>
+<li>Keep the selected value in <a href="../../Spira-User-Manual/Application-Wide/#unavailable-users-and-releases">user and release fields</a> when that user or release is no longer available [IN:6309] [IN:10284]</li>
+<li>Prevent an error when recording large numbers of automated test runs [IN:13638]</li>
+<li>Reduce SQL Server deadlocks and improve performance when working with requirements under heavy load [IN:13464] [IN:13524] [IN:13525] [IN:13526] [IN:13640] [IN:13944]</li>
+<li>Remove unnecessary event log warnings when a data sync plug-in is not enabled for a product [IN:11976]</li>
+<li>Restore the incident ID in the subject of notification emails sent when a comment is added [IN:13496]</li>
+<li>Security fixes [IN:8983] [IN:13318] [IN:13364] [IN:13489] [IN:13716] [IN:13717] [IN:13718] [IN:13719] [IN:13721] [IN:13824] [IN:13825]</li>
+<li>Show each product only once in the product dropdown when adding an association [IN:13326]</li>
+<li>Stop dashboard widgets from adding event log warnings about deleted artifacts [IN:13329] [IN:13330]</li>
+<li>Stop sending workflow transition emails to inactive users and to users who have turned off email notifications [IN:13499]</li>
+<li>Update the Library Information System sample product's test cases and test sets [IN:13784]</li>
+<li>Update the login page news banner [IN:13687]</li>
+</ul>
+</details>
 <h2 id="version-96-october-2026">Version 9.6 (October 2026)<a class="headerlink" href="#version-96-october-2026" title="Permanent link">¶</a></h2>
 <details class="bug">
 <summary>Bug fixes and enhancements</summary>
@@ -4560,7 +4621,7 @@
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
-<script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+<script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>

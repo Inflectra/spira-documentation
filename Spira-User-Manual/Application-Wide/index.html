@@ -7,9 +7,9 @@
 <link href="../Functionality-Overview/" rel="prev"/>
 <link href="../User-Product-Management/" rel="next"/>
 <link href="../../images/favicon.ico" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.0" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.1" name="generator"/>
 <title>Common Elements Across the Application - SpiraDocs</title>
-<link href="../../assets/stylesheets/main.618322db.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -375,6 +375,15 @@
 <span class="md-ellipsis">
       
         Overview
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#unavailable-users-and-releases">
+<span class="md-ellipsis">
+      
+        Unavailable Users and Releases
       
     </span>
 </a>
@@ -4601,6 +4610,15 @@
 </a>
 </li>
 <li class="md-nav__item">
+<a class="md-nav__link" href="#unavailable-users-and-releases">
+<span class="md-ellipsis">
+      
+        Unavailable Users and Releases
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
 <a class="md-nav__link" href="#comments">
 <span class="md-ellipsis">
       
@@ -4993,14 +5011,20 @@
 <p>The Overview tab is divided into a number of different sections. Each of these can be collapsed or expanded by clicking on the title of that section. This tab displays information about all the main fields of the artifact, as well as descriptions, comments, and other information.</p>
 <p>Many artifacts have a comments section that allows you to add and view discussions relating to the artifact:</p>
 <p><img alt="" src="../img/Requirements_Management_104.png"/></p>
-<p>Existing comments are displayed in order underneath the textbox in date order (either newest first or oldest first). To add a new comment, enter it into the textbox, and click the "<strong><em>Add Comment</em></strong>" button.</p>
+<p>Existing comments are displayed in date order (either newest first or oldest first). To add a new comment, enter it into the textbox, and click the "<strong><em>Add Comment</em></strong>" button.</p>
+<h3 id="unavailable-users-and-releases">Unavailable Users and Releases<a class="headerlink" href="#unavailable-users-and-releases" title="Permanent link">¶</a></h3>
+<p>User and release fields keep their value even when that user or release can no longer be picked from the field's dropdown. Saving the artifact keeps the value, so you are not forced to pick a new one. This also applies when you edit an artifact on its list page.</p>
+<ul>
+<li><strong>Users</strong>: a user field (such as Owner, Author, or Detected By) can be set to someone who has since been made inactive or removed from the product. The details page shows their name crossed out, with the tooltip "The user is unavailable".</li>
+<li><strong>Releases</strong>: a release field can be set to a release that its dropdown no longer lists. The details page still shows that release. For example, if the product is set to <a href="../../Spira-Administration-Guide/Product-Planning/#general">show only active releases in the Detected Release field</a>, an incident whose detected release has since been closed still shows that release.</li>
+</ul>
 <h3 id="comments">Comments<a class="headerlink" href="#comments" title="Permanent link">¶</a></h3>
 <p>The Comments section of an artifact lets you add and view comments related to that artifact:</p>
 <p><img alt="" src="../img/Incident_Tracking_245.png"/></p>
 <p>There are two parts to comments:</p>
 <p><strong>Viewing existing comments</strong>: </p>
 <ul>
-<li>at the top of the comments section is a list of all comments previously made on the artifact</li>
+<li>the comments section lists all comments previously made on the artifact</li>
 <li>comments are shown in date order (you can pick either newest-first or oldest-first)</li>
 <li>you can control whether comments are visible or not using the workflow controls for all artifacts that support workflows</li>
 <li>existing comments are <em>not</em> shown on popup forms (like those for editing an artifact on the Planning Board)</li>
@@ -5009,6 +5033,7 @@
 <ul>
 <li>There is a special permission on each product role that allows users with that role to add comments. Users who have this permission can add comments to all relevant artifacts. Users without this permission on their role can never add comments in that product.</li>
 <li>To add a comment to the artifact, enter your text into the rich text box, then click the "<strong><em>Add Comment</em></strong>" button to save.</li>
+<li>The comment box is shown above the existing comments when they are sorted newest first, and below them when sorted oldest first. Press "c" to jump straight to it (see <a href="../Appendix-1-Keyboard-Shortcuts/">keyboard shortcuts</a>).</li>
 </ul>
 <p><strong>Deleting comments</strong>:
 Users can delete comments that were made in error or that are no longer relevant. Who can delete what comments?</p>
@@ -5492,7 +5517,7 @@ Users can delete comments that were made in error or that are no longer relevant
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
-<script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+<script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>

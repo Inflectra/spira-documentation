@@ -7,9 +7,9 @@
 <link href="../../Wiki-Integration/XWiki/" rel="prev"/>
 <link href="../SpiraApps-Tutorial/" rel="next"/>
 <link href="../../images/favicon.ico" rel="icon"/>
-<meta content="mkdocs-1.6.1, mkdocs-material-9.7.0" name="generator"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.7.1" name="generator"/>
 <title>API Overview - SpiraDocs</title>
-<link href="../../assets/stylesheets/main.618322db.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/main.484c7ddc.min.css" rel="stylesheet"/>
 <link href="../../assets/stylesheets/palette.ab4e12ef.min.css" rel="stylesheet"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css?family=Nunito+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
@@ -4458,6 +4458,10 @@
 </tr>
 </tbody>
 </table>
+<div class="admonition warning">
+<p class="admonition-title">API Keys can expire</p>
+<p>Your system administrator can enable an <strong>API Key Rotation Interval</strong> security policy that makes API Keys expire after a set number of days (the default is 90 days). This applies to the API Key used for both the REST and SOAP APIs. Once a key expires, requests that use it are rejected with an "Access Denied" error until a new key is generated. See the <a href="../../Spira-Administration-Guide/System/#api-key-rotation-interval">API Key Rotation Interval</a> setting for more details.</p>
+</div>
 <h2 id="available-methods">Available Methods<a class="headerlink" href="#available-methods" title="Permanent link">¶</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:4"><input checked="checked" id="get" name="__tabbed_1" type="radio"/><input id="post" name="__tabbed_1" type="radio"/><input id="put" name="__tabbed_1" type="radio"/><input id="delete" name="__tabbed_1" type="radio"/><div class="tabbed-labels"><label for="get">GET</label><label for="post">POST</label><label for="put">PUT</label><label for="delete">DELETE</label></div>
 <div class="tabbed-content">
@@ -4764,6 +4768,7 @@ TestCase = 2, Incident = 3, Release = 4, TestRun = 5, Task = 6, TestStep = 7, Te
 <li>Verify the provided username and API Key</li>
 <li>Verify the Provided URL is correct (should be similar to <a href="https://companyname.spiraservice.net/services/v7_0/RestService.svc/YOUR_API_ENDPOINT">https://companyname.spiraservice.net/services/v7_0/RestService.svc/YOUR_API_ENDPOINT</a>)</li>
 <li>Generate a new API Key (<a href="http://spiradoc.inflectra.com/HowTo-Guides/Users-profile-management/#how-to-get-or-make-your-rss-token-or-api-key">here's how</a>) and try again</li>
+<li>Check if the API Key has expired. If your administrator has enabled the <a href="../../Spira-Administration-Guide/System/#api-key-rotation-interval">API Key Rotation Interval</a> policy, an expired key is rejected by both the REST and SOAP APIs until a new key is generated and your integration is reconfigured with it</li>
 <li>Check if the user is not locked out</li>
 <li>Check if the user is part of the workspace (product, program, etc.)</li>
 <li>Check the syntax: make sure to only use the "?" once in the URL</li>
@@ -4875,7 +4880,7 @@ TestCase = 2, Incident = 3, Release = 4, TestRun = 5, Task = 6, TestStep = 7, Te
 <div class="md-dialog" data-md-component="dialog">
 <div class="md-dialog__inner md-typeset"></div>
 </div>
-<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
-<script src="../../assets/javascripts/bundle.e71a0d61.min.js"></script>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["instant", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+<script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
 </body>
 </html>
