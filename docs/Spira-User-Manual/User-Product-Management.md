@@ -192,7 +192,7 @@ This section lists all the test sets (groups of test cases) you are the owner of
 ### My Pending Test Runs
 This section lists any test runs that you started executing in the test case module but haven't yet completed. Until a test case or test set is fully executed, a pending test run entry is stored in the system so that you can continue execution at a later date.
 
-Any pending test run can be either deleted or resumed by clicking on the appropriate button. In addition, there is the option to reassign the test run to another user that is a member of the product.
+Any pending test run can be either deleted or resumed by clicking on the appropriate button. In addition, there is the option to reassign the test run to another user that is a member of the product. For Sequential test sets, only the current test case is reassigned (see [Sequential Test Execution](Test-Execution.md/#sequential-test-execution)).
 
 
 ### My Assigned Tasks

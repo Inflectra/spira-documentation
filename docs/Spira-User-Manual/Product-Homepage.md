@@ -264,7 +264,7 @@ This section lists all the test runs that are currently being executed by tester
 
 ![](img/UserProduct_Management_74.png)
 
-Any pending test run can be either deleted or reassigned to another member of the product. **NOTE**: only product administrators can delete or reassign test runs from this widget.
+Any pending test run can be either deleted or reassigned to another member of the product. **NOTE**: only product administrators can delete or reassign test runs from this widget. For Sequential test sets, only the current test case is reassigned (see [Sequential Test Execution](Test-Execution.md/#sequential-test-execution)).
 
 
 ## Test Run Progress

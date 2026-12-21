@@ -1,5 +1,15 @@
 # Release Notes for Spira v9
 
+## Version 9.8 (January 2027)
+!!! info "Summary"
+    Spira 9.8 adds [Sequential test sets](../Spira-User-Manual/Test-Set-Management.md/#sequential-test-sets), which hand a test set from one tester to the next, one test case at a time.
+
+??? success "New Features"
+    - Adds a new "Sequential" test set type. Its test cases are run in order, each by its owner, and the execution stops at the first test case that does not pass. Learn more about [Sequential test execution](../Spira-User-Manual/Test-Execution.md/#sequential-test-execution) [RQ:6100] [RQ:6101] [RQ:6102] [RQ:6105]
+    - Adds a new [Notify Next Tester](../Spira-Administration-Guide/Product-Planning.md/#testing-settings) testing setting that emails the next tester when it is their turn in a Sequential test set [RQ:6103] [RQ:6104]
+
+??? bug "Bug fixes and enhancements"
+
 ## Version 9.7 (December 2026)
 
 !!! info "Summary"

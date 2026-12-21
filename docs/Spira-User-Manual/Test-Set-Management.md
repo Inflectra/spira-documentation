@@ -191,11 +191,12 @@ If you have **test configuration sets** defined in your product, you can assign 
 
 The Description section contains the long, formatted description of the test set. You can enter rich text or paste in from a word processing program or web page.
 
-!!! info "Manual or Automated Test Sets"
-    Test Sets can be marked as either for "Manual" or "Automated" test runs (via the "Type" field). 
+!!! info "Manual, Automated or Sequential Test Sets"
+    Test Sets can be marked as "Manual", "Automated" or "Sequential" (via the "Type" field). 
 
     - Manual: the test set can be executed (manually) by a tester from their "My Page". 
     - Automated: the test set will be executed by the automation host you specified.
+    - Sequential: the test set is executed by testers one test case at a time, in order, and stops at the first test case that does not pass. See [Sequential Test Sets](#sequential-test-sets).
 
 
 !!! question "How is the Test Set Last Execution Date Calculated"
@@ -226,6 +227,21 @@ Use the **Schedule on Build** field:
 - Using the **Post Build Wait Time** field you can add an offset (in seconds) for how long after the build to kick off the test sets
 - Only builds that finish against the release or sprint that the test set is set to will trigger the test set to execute
 - With this method, test sets can be setup to automatically run only after the build completes and at the exact delay you need.
+
+### Sequential Test Sets
+A Sequential test set runs its test cases one after the other, in the order listed on the [Test Cases](#overview-test-cases) tab. Use it when later test cases depend on earlier ones, or when different people must each complete their part of a process in turn (for example, a request that is submitted by one person, approved by a second and verified by a third).
+
+To create one, set the **Type** field of the test set to "Sequential". The type also appears on the Test Set List page, where you can show it as a column, filter by it and edit it, like any other test set field.
+
+How a Sequential test set differs from a Manual one:
+
+- It is always executed as a whole. The Execute button and Execute context-menu item on the test set's Test Cases tab are hidden, so you cannot run individual test cases from it.
+- Only the current test case can be edited during execution. Earlier test cases are locked once they are finished, and later ones are locked until it is their turn.
+- If a test case is not passed, the execution stops (see [Sequential Test Execution](Test-Execution.md/#sequential-test-execution)).
+
+The **Owner** of each test case in the test set is optional. If you set one, that user will be asked to run that test case when it is their turn. Test cases without an owner are run by the user who started the test set.
+
+To learn how to run a Sequential test set, see [Sequential Test Execution](Test-Execution.md/#sequential-test-execution). To be told when it is your turn, see the [Notify Next Tester](../Spira-Administration-Guide/Product-Planning.md/#testing-settings) setting.
 
 ### Overview - Parameters
 Test cases can have [parameters](Test-Case-Management.md/#parameters) associated with them. This enables one test case to be called several times and have different parameters passed in each case, making the operation different. E.g. you could have a generic "login to application" test case that others call as an initial step, which could be provided with different login information depending on the calling test case. In addition these parameters may be used by certain test automation engines.

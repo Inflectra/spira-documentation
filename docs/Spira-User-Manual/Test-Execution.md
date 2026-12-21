@@ -33,6 +33,8 @@ If you have not configured any releases for the product, then the release drop-d
 
 Once you have chosen the appropriate release name and/or custom properties, click the "***Next***" button to begin executing test steps. By default you will see the default test execution module, shown below.
 
+Test sets of type "Sequential" open in their own execution view, described in [Sequential Test Execution](#sequential-test-execution).
+
 There is a second test execution view: the [exploratory test execution module](#exploratory-test-execution). This has much in common with standard test execution but differs in a number of important ways. You will automatically see this module if the following three conditions are met;
 
 1.  you are executing a single test case (not a test set or a test case as part of a test set);
@@ -304,5 +306,36 @@ The toolbar at the top right of the page has a number of buttons:
 
 ![](img/Test_Case_Management_201.png)
 
+## Sequential Test Execution
+Executing a [Sequential test set](Test-Set-Management.md/#sequential-test-sets) runs its test cases one at a time, in order. Each test case is run by its owner, and the execution is handed from one owner to the next. The page looks and works like the standard test execution page, with the extra rules below.
 
+### Starting a Sequential Test Set
+Click "Execute" on the test set details page, the Test Set List page, or the test set widget on My Page. Spira opens the sequential execution page (you will see `TestExecuteSequential` in the URL) instead of the standard or exploratory page.
 
+When the test run starts, any test case in the test set that has no owner is assigned to you, the user who started it. Select the release and any other starting information as you would for a standard test run, then click "Next".
+
+If the first test case belongs to a different user, the pending test run moves to that user after you save the starting information. You can see the steps but cannot edit them. You can only leave the page. The owner finds the pending test run in their "My Pending Test Runs" widget.
+
+### Running the Test Cases
+- Only the current test case can be edited, and only by its owner. Finished test cases and test cases that are still waiting for their turn are read-only.
+- Record the status of each step as you would in standard execution.
+- The "Finish" button is enabled once the current test case has a status other than "Not Run".
+
+### Handing Off to the Next Owner
+When you finish a test case where all steps are Passed (or N/A), Spira returns you to the page you started from and passes the pending test run to the owner of the next test case:
+
+- If the next test case has a different owner, the pending test run moves to that user. It appears in their "My Pending Test Runs" widget and no longer appears in yours.
+- If you also own the next test case, the pending test run stays with you and you can resume it to continue.
+
+The next owner resumes the pending test run from their "My Pending Test Runs" widget. If the [Notify Next Tester](../Spira-Administration-Guide/Product-Planning.md/#testing-settings) setting is turned on, they also receive an email with a link to the pending test run.
+
+!!! warning "Failed, Blocked or Caution Steps End the Execution"
+    If any step in a test case is marked Failed, Blocked or Caution, "Finish" is enabled even if later steps are Not Run. Finishing that test case ends the whole execution: the test cases that were run are kept as test runs, and the test cases that were not reached are not run. For example, if the first test case fails, the result is a single test run.
+
+When the last test case is finished, the execution is complete and the test runs are created.
+
+### Reassigning a Pending Sequential Test Run
+Administrators can reassign a pending test run from the [All Pending Test Runs](Product-Homepage.md/#all-pending-test-runs) widget, for example when the current owner is unavailable. For a Sequential test set, only the current test case is reassigned. This differs from Manual test sets, where all test runs owned by the current user are reassigned. The new assignee must be an active member of the product.
+
+!!! tip "Permissions for Testers"
+    Give every user who executes Sequential test sets permission to view and create incidents in the product, so they can log incidents against steps during execution.
