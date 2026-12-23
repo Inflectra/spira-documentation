@@ -25,7 +25,7 @@ Please take a look at our [release notes](release-notes-v8.md) to see a complete
 
 ### Q4 2026
 - New AI agents in Inflectra.ai that can perform actions on your Spira data
-- [Sequential test sets](../Spira-User-Manual/Test-Set-Management.md/#sequential-test-sets) that hand execution from one tester to the next, one test case at a time, stopping at the first test case that does not pass
+- Sequential test sets that hand execution from one tester to the next, one test case at a time, stopping at the first test case that does not pass
 
 
 ## Coming next

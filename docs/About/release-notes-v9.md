@@ -2,13 +2,24 @@
 
 ## Version 9.8 (January 2027)
 !!! info "Summary"
-    Spira 9.8 adds [Sequential test sets](../Spira-User-Manual/Test-Set-Management.md/#sequential-test-sets), which hand a test set from one tester to the next, one test case at a time.
+    Spira 9.8 adds [Sequential test sets](../Spira-User-Manual/Test-Set-Management.md/#sequential-test-sets), which hand a test set from one tester to the next, one test case at a time. It also adds a tool to delete unused tags, new REST API endpoints for reports, and security fixes.
 
 ??? success "New Features"
     - Adds a new "Sequential" test set type. Its test cases are run in order, each by its owner, and the execution stops at the first test case that does not pass. Learn more about [Sequential test execution](../Spira-User-Manual/Test-Execution.md/#sequential-test-execution) [RQ:6100] [RQ:6101] [RQ:6102] [RQ:6105]
     - Adds a new [Notify Next Tester](../Spira-Administration-Guide/Product-Planning.md/#testing-settings) testing setting that emails the next tester when it is their turn in a Sequential test set [RQ:6103] [RQ:6104]
+    - Adds a new [Delete Tags](../Spira-Administration-Guide/Product-General-Settings.md/#product-data-tools) data tool that removes unused or mistyped tags from a product's list of suggested tags [IN:8883]
+    - New REST API endpoints to list, view, create, update, and delete [reports](../Spira-Administration-Guide/System-Reporting.md/#edit-reports), to preview a single report section, and to list the standard report sections and their default templates [RQ:6049] [RQ:6050] [RQ:6051] [RQ:6052] [RQ:6054] [RQ:6055] [RQ:6056] [RQ:6057]
+    - New REST API endpoint that lets any product member run a report or saved custom graph they are allowed to view, without needing report administrator rights [RQ:6069] [RQ:6070]
+    - New REST API endpoint to retrieve product settings, starting with whether the template allows bulk editing of statuses [IN:13743]
 
 ??? bug "Bug fixes and enhancements"
+    - Ask for confirmation before leaving a test run step while a screenshot is still uploading [IN:13566]
+    - Documentation and Knowledge Base article updates and enhancements [IN:13701] [IN:14040]
+    - Fix cloning a product, or creating one from an existing product, when a data sync mapping has multiple values [IN:13826]
+    - Increase the length of the version control custom fields to 255 characters [IN:13816]
+    - Restore linking an incident to a test run step whose test step was deleted or never existed, such as in automated test runs [IN:13462]
+    - Restore the SOAP API on sites where a load balancer or proxy handles HTTPS [IN:14093]
+    - Security fixes [IN:13686] [IN:13688] [IN:13689] [IN:13692] [IN:13994] [IN:13995] [IN:14026] [IN:14027] [IN:14099]
 
 ## Version 9.7 (December 2026)
 
