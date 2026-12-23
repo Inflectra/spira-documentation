@@ -1,12 +1,16 @@
 # Release Notes for Inflectra.ai
 
+## December 24 2026
+!!! bug "Bug fixes and enhancements"
+    - Fix Inflectra.ai quick actions sometimes responding in a different language from the artifact [IN:13937] [IN:13974]
+    - Let Inflectra.ai use the current date and time [IN:13835]
+
 ## December 11 2026
 
 !!! bug "Bug fixes and enhancements"
-    - Inflectra.ai jumps to RemoteLaunch for test automation questions instead of asking about the user's CI/CD setup [IN:14007]
-    - Inflectra.ai gives a wrong answer about SpiraApp Developer Mode [IN:14010]
-    - Inflectra.ai gives a wrong answer about loading SpiraApps [IN:14011]
-    - Inflectra.ai guardrail blocks a valid Spira question, apparently because it mentions "code" [IN:14014]
+    - Correct Inflectra.ai answers about loading SpiraApps and SpiraApp Developer Mode [IN:14010] [IN:14011]
+    - Improve Inflectra.ai answers to test automation questions [IN:14007]
+    - Stop Inflectra.ai from declining some valid questions about Spira as off-topic [IN:14014]
 
 ## November 27 2026
 
