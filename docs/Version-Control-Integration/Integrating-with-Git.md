@@ -11,6 +11,9 @@ The plug-in will clone a read-only "bare" (i.e. no working folder) copy of the G
 
 The current version of the Git plugin is compatible with Spira v4.2.0.2 or later.
 
+!!! info "Several repositories for one product"
+    This plug-in connects each Spira product to one Git repository. To browse several repositories from the same Git server in one product, use the [Git multi-repository plug-in](Integrating-with-Git-Multiple-Repositories.md) instead.
+
 ## Installing the Git Plug-In 
 Cloud hosted users and on-premise users on Spira 6+ can skip this section: all required files are included as part of the normal installation process. 
 

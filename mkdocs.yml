@@ -313,6 +313,7 @@ nav:
     
   - Source Code: 
     - Git: Version-Control-Integration/Integrating-with-Git.md
+    - Git (Multiple Repositories): Version-Control-Integration/Integrating-with-Git-Multiple-Repositories.md
     - Subversion: Version-Control-Integration/Integrating-with-Subversion.md
     - Mercurial: Version-Control-Integration/Integrating-with-Mercurial.md
     - Perforce: Version-Control-Integration/Integrating-with-Perforce.md
