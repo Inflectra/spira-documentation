@@ -25,6 +25,7 @@ For every request made to the Spira API, you must provide a valid username and A
 | api-key      | Your Spira API Key. Remember to include the curly brackets. Example: `{00000000-0000-0000-0000-000000000000}`.                        |
 | Accept       | This defines what format the response from the server should have. JSON format is supported so use `Accept: application/json`         |
 | Content-Type | This defines the format of the request payload data sent to the server. For POST and PUT methods use `Content-Type: application/json` |
+| User-Agent | Required in Spira Cloud environments (and best practice for all integrations) alongside `Content-Type`. Identifies your client or script (e.g., `MySpiraIntegration/1.0`). Requests without a `User-Agent` header may be rejected by the cloud load balancer before reaching Spira. |
 
 !!! warning "API Keys can expire"
     Your system administrator can enable an **API Key Rotation Interval** security policy that makes API Keys expire after a set number of days (the default is 90 days). This applies to the API Key used for both the REST and SOAP APIs. Once a key expires, requests that use it are rejected with an "Access Denied" error until a new key is generated. See the [API Key Rotation Interval](../Spira-Administration-Guide/System.md/#api-key-rotation-interval) setting for more details.
@@ -255,6 +256,13 @@ For other custom property types, instead of the `StringValue` field, please use 
 Some API operations let you filter results before retrieval. Look for POST methods with `sort_field` in their URL. Send an array of filter objects in the request body. Each object targets one field, and multiple filters are **ANDed** together.
 
 Each filter needs a `PropertyName` and exactly **one** value field. If multiple are set, only the first is used in this priority: `IntValue` → `StringValue` → `MultiValue` → `DateRangeValue`.
+
+ !!! info "Requirement Search: Parent & Child Hierarchy Behavior"
+ 
+ When filtering requirements via the Requirement Search REST endpoint, **any matching parent requirement is returned along with all of its child requirements**, even if those children do not match your filter criteria.
+
+ * **Example:** Filtering by `RequirementStatusId = 2` (Planned) returns all requirements with status **Planned** *plus* all child requirements under any matching parent—regardless of the children's own status.
+ * **Applies to all filters:** This behavior is not specific to status IDs; it applies to any filter passed to this endpoint. If you need only exact matches, apply a client-side filter to the returned list.
 
 ### Lookup / Integer Fields
 Lookup fields are fields like `IncidentStatusId`, `PriorityId`, `SeverityId`, `OwnerId`, `ReleaseId`, `IncidentTypeId`, and similar `…Id` fields. They hold a single integer ID referencing a value in a lookup list.
