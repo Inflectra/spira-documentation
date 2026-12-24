@@ -35,6 +35,9 @@ Teams can work seamlessly using both Spira and Jira Server or Jira DataCenter (h
 
 !!! info "Synchronization Note"
      
+    * **Initial Status for New Items (Spira -> Jira):** Creating new items from Spira to Jira with a status different from Jira's default workflow status is not supported. 
+    Any new item synced from Spira to Jira will always start in Jira's default workflow status. Once the item is created and synced, subsequent status updates are processed normally according to your status mappings.
+
     - The **default** sync mode is the best for when the dev team uses Jira, and the QA team uses Spira. Devs in Jira create and manage requirements/user stories, so these sync one-way to Spira. Spira users can see incidents created in Jira, but bugs reported by QA can be see in Jira. After bug creation, Jira users are in charge of updates, which sync back to Spira.
     - The **bidirectional** sync mode is similar to default, except that incident fully sync both ways - for new incidents/issues, and their updates. 
     - With **NoRequirements** parameter no requirements sync at all. Only Spira creates new incidents and tasks in Jira, while Jira is used as the system where existing incidents and tasks are updated back to Spira.
@@ -309,6 +312,11 @@ The datasync uses a special mapping field to identify what a Spira artifact shou
      | Requirement        | Release          | Fix Version     |
 
 ### Standard Field Data Mapping
+
+!!! info "Initial status when creating new items in Jira"
+     
+     When the Jira Server DataSync plugin creates a new item in Jira from Spira, it cannot set a status other than Jira's default workflow status. Newly synced items will always assume the default workflow status in Jira, regardless of the status initially selected in Spira. All subsequent status updates for already-synced items are processed normally.
+
 Mapping field values between Spira and Jira is a very important part of the configuration. Without this step, the datasync will not know what values to match things up with. For example, it will not know that an Jira issue with a type of "New Feature" should become an incident in Spira with a type of "Enhancement"
 
 This process starts on data mapping home page for the selected product you were on to [activate the datasync](#activate-the-datasync). On this page you will see a large list of options like in the screenshot below. This shows different fields across different artifacts. 
