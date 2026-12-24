@@ -133,6 +133,16 @@ You can also close the application safely at this time, if you wish.
 ![backup complete](img/Project_Backup_and_Migration_Electron_06.png)
 
 ## Migration
+
+!!! tip "Tip: Temporarily disable email notifications"
+     
+     As new artifacts and user accounts are added to the destination Spira instance, the migration may generate a number of email notifications. To keep inboxes quiet during the import, you may want to temporarily pause notifications beforehand:
+
+     * **System-wide (Recommended during import):** Go to **Administration > System > General Settings** (or **Notification Settings** / **Email Configuration**) and temporarily disable outgoing email/notifications on the destination instance.
+     * **Per template:** If you prefer to manage alerts at the template level, you can adjust or turn off event notifications under **Administration > Template >  Notifications**.
+
+     Once the migration reaches 100%, you can re-enable notifications so users continue receiving updates as usual.
+
 Once a backup has completed, you can migrate it to a Spira instance. This can be the same instance the backup came from, or any other Spira instance (version 9.4 or above). To start a migration:
 
 - click **Migrate** straight after a backup finishes, or click **Open Backup File** from the welcome screen and select the completed `.spirabackup` file
@@ -171,6 +181,10 @@ A product includes its users, so the next screen lets you set **default user set
 
 ### Confirm and start
 Confirm that all the details are correct on the summary screen, then start the migration by clicking **Start Migration**.
+
+!!! note "Notification check"
+    
+     If you have not already done so, make sure email notifications are temporarily disabled on the destination Spira instance before clicking **Start Migration** to avoid sending bulk emails to users.
 
 !!! info "Your credentials are never stored"
     For your security, any default password, security question, and security answer you enter are used only during the migration and are never saved to the backup file.
