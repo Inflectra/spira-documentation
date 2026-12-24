@@ -257,11 +257,11 @@ Some API operations let you filter results before retrieval. Look for POST metho
 
 Each filter needs a `PropertyName` and exactly **one** value field. If multiple are set, only the first is used in this priority: `IntValue` → `StringValue` → `MultiValue` → `DateRangeValue`.
 
-!!! info "Requirement Search: Parent & Child Hierarchy Behavior"
+ !!! info "Requirement Search: Parent & Child Hierarchy Behavior"
     
     When filtering requirements via the Requirement Search REST endpoint, **any matching parent requirement is returned along with all of its child requirements**, even if those children do not match your filter criteria.
 
-    * **Example:** Filtering by `RequirementStatusId = 2` (Planned) returns all requirements with status **Planned** *plus* all child requirements under any matching parent—regardless of the children's own status.
+    * **Example:** Filtering by `RequirementStatusId = 2` (Planned) returns all requirements with status **Planned** *plus* all child requirements under any matching parent - regardless of the children's own status.
     * **Applies to all filters:** This behavior is not specific to status IDs; it applies to any filter passed to this endpoint. If you need only exact matches, apply a client-side filter to the returned list.
 
 ### Lookup / Integer Fields
