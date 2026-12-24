@@ -30,7 +30,10 @@ Please take a look at our [release notes](release-notes-v8.md) to see a complete
 ## Coming next
 These features are planned for upcoming releases. Please note timelines may shift as work progresses.
 
-- New focused AI agents designed to help with specific tasks, such as creating and modifying custom reports, and processing documents.
+- New focused AI agents designed to help with specific tasks, such as creating and modifying custom reports.
+
+### Q1 2027
+- Intelligent Document Processing (IDP) in Inflectra.ai to allow agents to read and interact with documents stored in Spira
 
 ## Longer term thematic ideas
 The list below are features that we are focused on delivering but not in the above timeline. We look for ways to deliver each (all or in part) with smaller enhancements in the short-term, or to integrate them into our timeline based on user feedback.
@@ -42,7 +45,6 @@ The list below are features that we are focused on delivering but not in the abo
     - Targeted risk analysis of artifacts in different dimensions (such as governance, security, and compliance)
     - Deeper contextual searching and analysis of artifact data and associations to provide new insights and faster workflows
     - Natural language report creation, allowing users to create custom graphs and reports using natural language
-    - Intelligent Document Processing (IDP) to read and summarize documents stored in Spira
     - Chat with specialist agents across many parts of the application, allowing users to request specific actions to be performed as well as asking questions
 
 - **Enhance traceability** with a new requirement view with integrated test case analysis and potentially other artifacts.
