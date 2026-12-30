@@ -1,6 +1,20 @@
 # Release Notes for Spira Addons
 This page shows summary information about releases in Spira's addons, data syncs, integrations, and optional features.
 
+## January 2027
+- [Product Migration Tool](../Migration-and-Integration/Spira-Migration-Tool.md) v2.0.0-beta8:
+
+    - Bug Fixes and Enhancements
+        - [IN:13229] Fix up embedded images in markdown documents during product migration 
+        - [IN:13559] Product roles with 'Limited View' enabled have it disabled after migration 
+        - [IN:13597] Migrate requirement steps 
+        - [IN:13738] Add artifact info to backup error logs and continue on failures 
+        - [IN:13795] Fix not migrating manual test runs that link to a deleted test set 
+        - [IN:13796] Fix ownerId of test sets being set to null 
+        - [IN:13804] Fix not migrating test run associations 
+        - [IN:13811] Allow users to pause processing between artifacts of the same type instead of blocking until the entire step is complete 
+        - [IN:13989] Remove attachment links in rich text fields if documents are not migrated 
+
 ## December 2026
 - [Spira MCP Server](https://github.com/Inflectra/mcp-server-spira) v2.1.1:
 
