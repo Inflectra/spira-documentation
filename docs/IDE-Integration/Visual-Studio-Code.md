@@ -1,3 +1,6 @@
+# Integrating with Visual Studio Code
+!!! abstract "Compatible with SpiraTest, SpiraTeam, SpiraPlan"
+
 # Visual Studio Code
 
 This plugin creates a new custom view which allows you to seamlessly view your assigned Spira Tasks, Requirements, and Incidents as well as create brand new Tasks right from Visual Studio Code.
