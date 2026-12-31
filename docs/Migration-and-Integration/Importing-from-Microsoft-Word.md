@@ -1,8 +1,11 @@
+# Importing from Microsoft Word (2003, 2005, 2010+)
+!!! abstract "Compatible with SpiraTest, SpiraTeam, SpiraPlan"
+
 # Importing from Microsoft Word
 
 The web-based interface of Spira is ideal for creating and managing requirements, test cases and incidents for a new project. However often an organization will often have existing requirements documentation and test case templates in Microsoft Word format that need to get easily migrated into Spira.
 
-To simplify this task, Spira comes with a Microsoft Word Add-In that can export requirements and test cases from a populated Word document into Spira. Note that this guide refers to Spira, but the Word Add-In works with SpiraTest®, SpiraTeam® and SpiraPlan®.
+To simplify this task, Spira comes with a Microsoft Word Add-In that can export requirements and test cases from a populated Word document into Spira.
 
 
 ## Installing the Microsoft Word Add-In

@@ -1,13 +1,13 @@
 ## Inflectra
-# Spira Platform Documentation
+# Spira™ Platform Documentation
 
 !!! success "Documentation version"
-    **This site was last updated for version 9.7.0.0 of SpiraTest, SpiraTeam, and SpiraPlan**
+    **This site was last updated for version 9.7.0.0 of SpiraTest®, SpiraTeam®, SpiraPlan®**
 
     **There are no beta features currently available**
 
 
-This documentation is for the entire Spira suite of products: [SpiraTest, SpiraTeam, SpiraPlan](./About/introduction-to-spira.md), and all relevant addons and extensions. Compare Spira editions [here](./About/edition-comparison.md).
+This documentation is for the entire Spira™ suite of products: [SpiraTest, SpiraTeam, SpiraPlan](./About/introduction-to-spira.md), and all relevant addons and extensions. Compare Spira™ editions [here](./About/edition-comparison.md).
 
 Use the menu on the left to navigate to the different documentation pages. On each page the navigation on the right helps you move around the section of that specific page.
 

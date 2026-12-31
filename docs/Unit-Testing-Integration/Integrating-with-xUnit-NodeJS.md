@@ -1,3 +1,6 @@
+# Integrating with xUnit (Node.js)
+!!! abstract "Compatible with SpiraTest, SpiraTeam, SpiraPlan"
+
 # Spira xUnit Integration (Node.js)
 When you run automated tests using a framework such as PlayWright or JUnit, the test results are often generated in a standard XML format. This is known as the [xUnit](https://en.wikipedia.org/wiki/XUnit) format. This XML file contains a list of the test cases that were executed, the results for each test case, and potentially a list of associated screenshots or other attachments.
 
