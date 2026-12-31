@@ -51,7 +51,7 @@
     - Reduce SQL Server deadlocks and improve performance when working with requirements under heavy load [IN:13464] [IN:13524] [IN:13525] [IN:13526] [IN:13640] [IN:13944]
     - Remove unnecessary event log warnings when a data sync plug-in is not enabled for a product [IN:11976]
     - Restore the incident ID in the subject of notification emails sent when a comment is added [IN:13496]
-    - Security fixes [IN:8983] [IN:13318] [IN:13364] [IN:13489] [IN:13716] [IN:13717] [IN:13718] [IN:13719] [IN:13721] [IN:13824] [IN:13825]
+    - Security fixes [IN:8983] [IN:13318] [IN:13364] [IN:13489] [IN:13690] [IN:13691] [IN:13716] [IN:13717] [IN:13718] [IN:13719] [IN:13721] [IN:13824] [IN:13825] [IN:14120]
     - Show each product only once in the product dropdown when adding an association [IN:13326]
     - Stop dashboard widgets from adding event log warnings about deleted artifacts [IN:13329] [IN:13330]
     - Stop sending workflow transition emails to inactive users and to users who have turned off email notifications [IN:13499]
