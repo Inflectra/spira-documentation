@@ -32,8 +32,14 @@ These features are planned for upcoming releases. Please note timelines may shif
 
 - New focused AI agents designed to help with specific tasks, such as creating and modifying custom reports.
 
-### Q1 2027
-- Intelligent Document Processing (IDP) in Inflectra.ai to allow agents to read and interact with documents stored in Spira
+### Q1/Q2 2027
+- Inflectra.ai agents that are able to read and interact with documents
+- Git multi-repository plugin, to connect one Spira product to several Git repositories on the same Git host
+- Updated Azure DevOps data sync plugin that uses the latest Azure DevOps REST APIs
+- Spira MCP Server improvements and new features
+- Service user accounts in Spira: dedicated accounts for API and external tool access
+- Modernized dashboards in Spira
+- Simpler configuration enhancements for the Jira and Azure DevOps data sync plugins
 
 ## Longer term thematic ideas
 The list below are features that we are focused on delivering but not in the above timeline. We look for ways to deliver each (all or in part) with smaller enhancements in the short-term, or to integrate them into our timeline based on user feedback.
